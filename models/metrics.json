@@ -1,0 +1,44 @@
+{
+  "model_name": "Enhanced Logistic Regression",
+  "dataset_size": 17513,
+  "training_size": 14886,
+  "test_size": 2627,
+  "sklearn_version": "1.10.0",
+  "random_state": 42,
+  "validation_results": [
+    {
+      "accuracy": 0.9802055576703465,
+      "precision": 0.9843423799582464,
+      "recall": 0.9622448979591837,
+      "f1": 0.9731682146542827,
+      "true_negatives": 1632,
+      "false_positives": 15,
+      "false_negatives": 37,
+      "true_positives": 943,
+      "model": "Text-only Logistic Regression",
+      "training_time": 12.904289100000824
+    },
+    {
+      "accuracy": 0.9840121811952798,
+      "precision": 0.9825102880658436,
+      "recall": 0.9744897959183674,
+      "f1": 0.9784836065573771,
+      "true_negatives": 1630,
+      "false_positives": 17,
+      "false_negatives": 25,
+      "true_positives": 955,
+      "model": "Enhanced Logistic Regression",
+      "training_time": 9.684100200000103
+    }
+  ],
+  "test_metrics": {
+    "accuracy": 0.9832508564902931,
+    "precision": 0.988517745302714,
+    "recall": 0.9663265306122449,
+    "f1": 0.977296181630547,
+    "true_negatives": 1636,
+    "false_positives": 11,
+    "false_negatives": 33,
+    "true_positives": 947
+  }
+}
