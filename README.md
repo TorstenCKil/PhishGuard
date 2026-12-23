@@ -1,6 +1,8 @@
 # PhishGuard
 A machine learning-powered phishing email detection application featuring natural language processing, suspicious URL analysis, and explainable threat predictions.
 
+**Live Demo:** [Launch PhishGuard](https://phishguard-zeshable.streamlit.app/)
+
 ## Features
 
 - Machine learning-based phishing email classification
